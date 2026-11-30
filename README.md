@@ -18,8 +18,15 @@ Each app is its own Vercel project. This site forwards to them, the same way vai
 | `/ramayana` | Riya's Ramayana | `riyas-ramayana` |
 | `/ayu` | Ayu | `ayu` |
 | (link out) | Anaaj | hosted on Lovable at anaaj.lovable.app |
+| `/principles` | Riya's Principles | served from this repo (`principles/`) |
 
 The old addresses on vaishalimittal.com (`/wonder`, `/ramayana`, `/ayu`) keep working; they are forwarded in that site's `next.config.mjs`.
+
+## Riya's Principles
+
+`principles/` is a static page, not a separate app. Its text and backgrounds are generated outside this repo
+(`riya-principles/` next to this folder: edit `riya-principles.md` and the content in `build.py`, then run `python3 site.py`,
+which rewrites `principles/index.html` and `principles/images/`).
 
 ## Updating
 
